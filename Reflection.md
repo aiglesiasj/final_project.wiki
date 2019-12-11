@@ -1,4 +1,4 @@
-eatwe
+Throughout this project, we have progressively developed our knowledge in Arduino and programming it. From the beginning, we knew that due to the high sensitivity of the proximity sensors of the arduinos it would be difficult to reduce their control area to the capacity of a room, but we continued with the project as it seems to us a very interesting way to carry out an experiment with sensors applied to the field of daily life. To do this, we had to investigate different ways of integrating technology into pieces of "wearable" clothing, being the necklace chosen because it is an open area, sensitive and height, to facilitate the interaction between the arduinos. Finally, with the built code and the quality of the proximity signal edited in convenience of our operating range of the prototype, we achieved the completion of the functionality of the necklace and give life to our project. This experience has taken us further into the world of computing and data management, which will help us for future university projects. Besides designing the product, we can give it an automated functionality.
 
 
 [Home](https://github.com/aiglesiasj/final_project/wiki)
