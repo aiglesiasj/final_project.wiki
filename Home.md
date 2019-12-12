@@ -11,4 +11,5 @@ Welcome to the final_project wiki!
 
 
 This project is used as an object proximity detector.
-This wereable allows the user feel the proximity of an object. This feeling consists in a heart beat imitation, that is done with a vibration motor. The closer the object is, the faster will vibrate.
+This wereable allows the user feel the proximity of an object. This feeling consists in a heart beat imitation, that is done with a vibration motor. The closer the object is, the faster will vibrate. If the object is really far, there will not be any vibration. 
+This wereable has also a textile button that allows to turn on and turn off the wereable.
